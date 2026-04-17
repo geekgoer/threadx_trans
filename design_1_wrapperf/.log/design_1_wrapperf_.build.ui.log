@@ -1,0 +1,418 @@
+2025-12-25T15:39:19.028607800255-15:39:19 **** Build of project design_1_wrapperf ****
+000-buildplatform.bat 1068 design_1_wrapperf  
+000-XSDB Server Channel: tcfchan#1
+000-Reading the platform  : "design_1_wrapperf"
+000-Building the zynqmp_fsbl application.
+000-make: Nothing to be done for 'all'.
+000-
+000-Building the zynqmp_pmufw application.
+000-make: Nothing to be done for 'all'.
+000-
+000-Building the BSP Library for domain  - domain_psu_cortexr5_0 on processor psu_cortexr5_0
+000-"Running Make include in psu_cortexr5_0/libsrc/avbuf_v2_3/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/avbuf_v2_3/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-
+000-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfl
+000-oat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/axipmon_v6_8/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/axipmon_v6_8/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/canps_v3_4/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/canps_v3_4/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-
+000-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfl
+000-oat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/clockps_v1_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/clockps_v1_2/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/coresightps_dcc_v1_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/coresightps_dcc_v1_7/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-
+000-none-eabi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -W
+000-extra -mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/cpu_cortexr5_v1_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/cpu_cortexr5_v1_7/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-non
+000-e-eabi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wext
+000-ra -mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/csudma_v1_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/csudma_v1_6/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/ddrcpsu_v1_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/ddrcpsu_v1_2/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/dpdma_v1_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/dpdma_v1_2/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-
+000-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfl
+000-oat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/emacps_v3_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/emacps_v3_11/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/gpiops_v3_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/gpiops_v3_7/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/gpio_v4_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/gpio_v4_6/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/iicps_v3_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/iicps_v3_11/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/ipipsu_v2_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/ipipsu_v2_6/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/pciepsu_v1_1/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/pciepsu_v1_1/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/qspipsu_v1_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/qspipsu_v1_11/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-ea
+000-bi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -
+000-mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/resetps_v1_3/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/resetps_v1_3/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/rtcpsu_v1_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/rtcpsu_v1_9/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/scugic_v4_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/scugic_v4_2/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/sdps_v3_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/sdps_v3_9/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/standalone_v7_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/standalone_v7_2/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-
+000-eabi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra
+000- -mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/sysmonpsu_v2_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/sysmonpsu_v2_6/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-e
+000-abi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra 
+000--mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/ttcps_v3_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/ttcps_v3_11/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/uartps_v3_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/uartps_v3_9/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/usbpsu_v1_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/usbpsu_v1_7/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/video_common_v4_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/video_common_v4_9/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-non
+000-e-eabi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wext
+000-ra -mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make include in psu_cortexr5_0/libsrc/zdma_v1_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/zdma_v1_9/src -s include  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/avbuf_v2_3/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/avbuf_v2_3/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as"
+000- "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloat
+000--abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling avbuf"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/axipmon_v6_8/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/axipmon_v6_8/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling axipmon"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/canps_v3_4/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/canps_v3_4/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as"
+000- "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloat
+000--abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling canps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/clockps_v1_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/clockps_v1_2/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling clockps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/coresightps_dcc_v1_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/coresightps_dcc_v1_7/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-non
+000-e-eabi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wext
+000-ra -mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling coresightps_dcc"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/cpu_cortexr5_v1_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/cpu_cortexr5_v1_7/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-e
+000-abi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra 
+000--mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling cpu_cortexr5"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/csudma_v1_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/csudma_v1_6/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling csudma"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/ddrcpsu_v1_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/ddrcpsu_v1_2/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling ddrcpsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/dpdma_v1_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/dpdma_v1_2/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as"
+000- "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloat
+000--abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling dpdma"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/emacps_v3_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/emacps_v3_11/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling emacps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/gpiops_v3_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/gpiops_v3_7/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling gpiops"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/gpio_v4_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/gpio_v4_6/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as" 
+000-"ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloat-
+000-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling gpio"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/iicps_v3_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/iicps_v3_11/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling iicps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/ipipsu_v2_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/ipipsu_v2_6/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling ipipsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/pciepsu_v1_1/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/pciepsu_v1_1/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling pciepsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/qspipsu_v1_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/qspipsu_v1_11/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-
+000-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfl
+000-oat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling qspipsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/resetps_v1_3/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/resetps_v1_3/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-a
+000-s" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mflo
+000-at-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling resetps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/rtcpsu_v1_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/rtcpsu_v1_9/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling rtcpsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/scugic_v4_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/scugic_v4_2/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling scugic"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/sdps_v3_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/sdps_v3_9/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as" 
+000-"ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloat-
+000-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling sdps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/standalone_v7_2/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/standalone_v7_2/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eab
+000-i-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -m
+000-float-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling standalone R5"
+000-
+000-In file included from usleep.c:45:
+000/design_1_wrapperf70-1-1#pragma message: For the sleep routines, CortexR5 PMU cycle counter is used0-xtime_l.h:70:9: note: #pragma message: For the sleep routines, CortexR5 PMU cycle counter is used
+000-   70 | #pragma message ("For the sleep routines, CortexR5 PMU cycle counter is used")
+000-      |         ^~~~~~~
+000-In file included from xpm_counter.c:49:
+000/design_1_wrapperf70-1-1#pragma message: For the sleep routines, CortexR5 PMU cycle counter is used0-xtime_l.h:70:9: note: #pragma message: For the sleep routines, CortexR5 PMU cycle counter is used
+000-   70 | #pragma message ("For the sleep routines, CortexR5 PMU cycle counter is used")
+000-      |         ^~~~~~~
+000-xpm_counter.c: In function 'Xpm_SetEvents':
+000/design_1_wrapperf347-1-1'PmcrEventCfg32' is deprecated [-Wdeprecated-declarations]1-xpm_counter.c:347:2: warning: 'PmcrEventCfg32' is deprecated [-Wdeprecated-declarations]
+000-  347 |  static PmcrEventCfg32 PmcrEvents[] = {
+000-      |  ^~~~~~
+000-In file included from xil_sleeptimer.c:32:
+000/design_1_wrapperf70-1-1#pragma message: For the sleep routines, CortexR5 PMU cycle counter is used0-xtime_l.h:70:9: note: #pragma message: For the sleep routines, CortexR5 PMU cycle counter is used
+000-   70 | #pragma message ("For the sleep routines, CortexR5 PMU cycle counter is used")
+000-      |         ^~~~~~~
+000-In file included from xtime_l.c:44:
+000/design_1_wrapperf70-1-1#pragma message: For the sleep routines, CortexR5 PMU cycle counter is used0-xtime_l.h:70:9: note: #pragma message: For the sleep routines, CortexR5 PMU cycle counter is used
+000-   70 | #pragma message ("For the sleep routines, CortexR5 PMU cycle counter is used")
+000-      |         ^~~~~~~
+000-In file included from sleep.c:44:
+000/design_1_wrapperf70-1-1#pragma message: For the sleep routines, CortexR5 PMU cycle counter is used0-xtime_l.h:70:9: note: #pragma message: For the sleep routines, CortexR5 PMU cycle counter is used
+000-   70 | #pragma message ("For the sleep routines, CortexR5 PMU cycle counter is used")
+000-      |         ^~~~~~~
+000-"Running Make libs in psu_cortexr5_0/libsrc/sysmonpsu_v2_6/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/sysmonpsu_v2_6/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi
+000--as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mf
+000-loat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling sysmonpsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/ttcps_v3_11/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/ttcps_v3_11/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling ttcps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/uartps_v3_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/uartps_v3_9/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling uartps"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/usbpsu_v1_7/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/usbpsu_v1_7/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as
+000-" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloa
+000-t-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling usbpsu"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/video_common_v4_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/video_common_v4_9/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-e
+000-abi-as" "ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra 
+000--mfloat-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling video_common"
+000-
+000-"Running Make libs in psu_cortexr5_0/libsrc/zdma_v1_9/src"
+000-
+000-make -C psu_cortexr5_0/libsrc/zdma_v1_9/src -s libs  "SHELL=CMD" "COMPILER=armr5-none-eabi-gcc" "ASSEMBLER=armr5-none-eabi-as" 
+000-"ARCHIVER=armr5-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c -mcpu=cortex-r5" "EXTRA_COMPILER_FLAGS=-g -DARMR5 -Wall -Wextra -mfloat-
+000-abi=hard -mfpu=vfpv3-d16"
+000-
+000-"Compiling zdma"
+000-
+000-'Finished building libraries'
+000-
+00255-
+15:39:50 Build Finished (took 31s.947ms)
+
